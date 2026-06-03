@@ -1,0 +1,742 @@
+.signup-outer-container {
+  background-color: #1e293b;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: "16px";
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 1145px;
+  height: 640px;
+  background-color: #f8f8f8;
+  display: flex;
+  flex-direction: row;
+  box-shadow: 0px 6px 20px #00000033;
+  overflow: hidden;
+  align-items: center;
+}
+
+/* Left Side: Form Section */
+.signup-form-container {
+  flex: 2;
+}
+
+.fade-in {
+  animation: fadeInUp 0.8s ease forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo */
+.signup-logo-container {
+  display: flex;
+  justify-content: center;
+  /* margin-top: 0px; */
+}
+
+.signup-logo {
+  width: 240px;
+}
+
+/* Heading */
+.signup-heading {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.42px;
+  text-align: center;
+  margin-top: 16px;
+  margin-bottom: 40px !important;
+}
+
+/* Input Section Wrappers */
+.signup-input-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+}
+
+/* Input Fields */
+.signup-input-fields {
+  display: flex;
+  gap: 16px;
+  width: 632px;
+  font-size: 14px;
+}
+
+/* Remove previous shadows to prevent overlap */
+.MuiOutlinedInput-root.Mui-focused {
+  box-shadow: none !important;
+  position: relative;
+}
+
+/* Add a pseudo-element that creates the glow */
+.MuiOutlinedInput-root.Mui-focused::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 4px;
+  box-shadow: 0 0 8px 2px rgba(37, 99, 235, 0.5);
+  pointer-events: none;
+  z-index: 0;
+  border-color: #2563eb !important;
+}
+
+/* Ensure label sits above glow */
+.MuiInputLabel-root {
+  position: relative;
+  background-color: #f8f8f8;
+  z-index: 1;
+}
+
+/* Right Side: Image Section */
+.signup-image-container {
+  flex: 1;
+  height: 100%;
+}
+
+.slide-in-right {
+  animation: slideInRight 1s ease forwards;
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+@keyframes slideInRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.signup-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* recaptcha */
+.recaptcha {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 744px;
+  margin: 16px;
+}
+
+/* Google Signup Button */
+.google-button {
+  color: #000000;
+  width: 300px;
+  height: 40px;
+  border-color: #2563eb !important;
+  text-transform: none;
+  letter-spacing: 0.42px;
+  font-family: "Segoe UI", sans-serif;
+  margin-bottom: 10px;
+}
+
+.google-button:hover {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Signup Submit Button */
+.signup-button {
+  background-color: #2563eb !important;
+  width: 300px;
+  height: 40px;
+}
+
+.signup-button:hover {
+  background-color: white !important;
+  color: #000000;
+  border: 2px solid #2563eb !important;
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.6);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Login Link Text */
+.signup-login-link {
+  margin: 0%;
+  width: 216px;
+  height: 15px;
+  font-size: 12px !important;
+  letter-spacing: 0.42px !important;
+  text-align: center;
+  gap: 0 !important;
+}
+
+/* Divider */
+.signup-divider-container {
+  width: 295px;
+}
+
+.signup-divider {
+  color: #6b7280;
+  max-width: 295px;
+  width: 100%;
+}
+
+/* Button Group Layout */
+.signup-button-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+/*for login */
+
+/* Login-specific input container */
+.login-input-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+/* Login-specific input field layout */
+.login-input-fields {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+}
+
+/* Width and height for login input fields */
+.login-input-fields .MuiFormControl-root,
+.login-input-fields .MuiTextField-root {
+  width: 300px;
+}
+
+.login-input-fields .MuiOutlinedInput-input {
+  height: 40px;
+  padding: 10px 14px;
+  box-sizing: border-box;
+}
+
+.login-input-fields .MuiInputBase-root {
+  height: 40px;
+}
+
+
+
+/* Responsive Adjustments */
+
+
+@media (max-width: 700px) {
+  .signup-card {
+    flex-direction: column;
+    height: 'auto';
+    width: 'auto';
+    border-radius: 24px;
+    /* position: relative; */
+    z-index: 2;
+  }
+
+  .signup-image-container {
+    position: relative;
+    top: 0;
+    right: 0;
+    width: 432px;
+    height: 307px;
+    z-index: 0;
+    overflow: hidden;
+  }
+
+  .signup-form-container {
+    padding: 20px;
+    z-index: 1;
+  }
+
+  .signup-input-fields {
+    flex-direction: column;
+    gap: 16px;
+    max-width: 100%;
+    font-size: 14px;
+  }
+}
+@media (max-width: 700px) {
+  .signup-card {
+    flex-direction: column;
+    height: auto;
+    width: auto;
+    border-radius: 24px;
+    z-index: 2;
+  }
+
+  /* Show image first */
+  .signup-image-container {
+    order: 1; /* Move image on top */
+    width: 100%;
+    height: 250px; /* adjust height for mobile */
+    overflow: hidden;
+  }
+
+  .signup-form-container {
+    order: 2; /* Form below */
+    padding: 20px;
+    z-index: 1;
+    /* width: 100%; */
+  }
+
+  .signup-input-fields {
+    flex-direction: column;
+    gap: 16px;
+    max-width: 100%;
+    font-size: 14px;
+  }
+}
+
+@media  (max-width: 700px) {
+/* .signup-image {
+      width: 430px;
+    height: 307px;
+} */
+
+}
+@media (min-width: 340px) and (max-width: 700px) {
+
+        .signup-form-container {
+        top: -105px;
+        width: 280px;
+        }
+        .signup-outer-container {
+          height: 100%;
+        }
+        .signup-form-container{
+      background: white;
+    position: relative;
+margin-top: 28px;
+}
+.signup-card{
+  background: none;
+  border-radius: 0px;
+}
+}
+
+@media (min-width: 340px) and (max-width: 375px) {
+    .signup-image {
+        width: 364px;
+        height: 222px;
+    }
+     .signup-form-container{
+      background: white;
+    border-radius: 11px;
+     }
+        }
+  @media (min-width: 376px) and (max-width: 420px) {
+    .signup-image {
+        width: 416px;
+        height: 222px;
+    }
+
+    .signup-form-container {
+        order: 2;
+        padding: 30px;
+        z-index: 1;
+        border-radius: 24px;
+    }    
+}
+
+ @media (min-width: 420px) and (max-width: 500px) {
+    .signup-image {
+        width: 500px;
+        height: 280px;
+    }
+    .signup-form-container {
+        order: 2;
+        padding: 25px;
+        z-index: 1;
+        border-radius: 24px;
+        width: 320px;
+    }
+  }
+    @media (min-width: 550px) and (max-width: 600px) {
+    .signup-image {
+        width: 535px;
+        height: 296px;
+    }
+  }
+@media (min-width: 500px) and (max-width: 650px) {
+    .signup-image {
+        width: 577px;
+        height: 289px;
+    }
+        .signup-form-container{
+
+        background: white;
+        position: relative;
+        margin-top: 28px;
+        border-radius: 24px;
+        padding: 28px;
+        height: 300px;
+                width: 300px;
+    }
+}
+
+@media (min-width: 550px) and (max-width: 650px) {
+    .signup-image {
+        width: 600px;
+        height: 289px;
+    }
+    .signup-form-container{
+
+        background: white;
+        position: relative;
+        margin-top: 28px;
+        border-radius: 24px;
+        padding: 28px;
+        height: 300px;
+                width: 300px;
+    }
+}
+@media (min-width: 600px) and (max-width: 650px) {
+    .signup-image {
+        width: 650px;
+        height: 340px;
+    }
+}
+@media (min-width: 651px) and (max-width:699px) {
+    .signup-image {
+        width: 680px;
+         height: 340px;
+    }
+        .signup-form-container{
+            background: white;
+        position: relative;
+        margin-top: 28px;
+        border-radius: 24px;
+        padding: 28px;
+        height: 300px;
+            width: 330px;
+        }
+}
+
+
+.captcha-wrapper{
+  display: flex;
+    position: relative;
+    left: -13px;
+}
+
+
+
+@media (min-width: 770px) and (max-width:1050px) {
+/* signup card css */
+.signupCardflex{
+  display: block !important;
+}
+.remove-signup-image{
+  display: none !important;
+}
+.signup-logo-container {
+    margin-top: 30px;
+}
+}
+
+
+
+/* @media (min-width: 700px) and (max-width:750px) {
+.signup-card-forgot{
+  height: 640px; 
+    background-color: #f8f8f8;
+    display: block
+}
+.forgot-image{
+  display: none !important;
+}
+} */
+.forgot-image{
+  display: block;
+}
+@media (min-width: 299px) and (max-width:698px) {
+.forgot-image{
+  display: block;
+}
+
+}
+@media (min-width: 500px) and (max-width:699px) {
+    .signup-form-container-forgot {
+        width: 398px;
+        height: 398px;
+    } 
+
+}
+/* 
+@media (min-width: 900px) {
+    .css-3fj61n {
+        margin-left:0px !important; 
+        padding:0px !important;
+    }
+}
+
+.css-95fbi3{
+      padding-bottom: 14px;
+      border-left: 1px solid #e0e0e0; 
+}
+.css-11we8js{
+    z-index: 1183 !important;
+}*/
+.css-j0ozid img{
+  width: 150.538px;
+    height: 57px !important;
+} 
+
+
+@media (min-width: 299px) and (max-width:899px)  {
+    .css-wuyp7t-MuiPaper-root-MuiCard-root {
+        width: 90% !important;
+    }
+        .css-3fj61n {
+        padding: 16px 5px !important;
+    }
+    .css-1f95cm6{
+      display: block !important;
+    }
+        .css-wuyp7t-MuiPaper-root-MuiCard-root {
+        width: 310px !important;
+        margin: auto !important;
+    }
+    .css-zjhuaj-MuiGrid-root {
+    flex-direction: column !important;
+    display: flex;
+    flex-wrap: nowrap !important;
+}
+.css-1qjc8og-MuiButtonBase-root-MuiListItemButton-root.Mui-selected {
+    background-color: #2563EB;
+    width: 284px !important;
+    padding: 8px 40px 8px 20px !important;
+    height: 35px !important;
+}
+/* .css-1s8l0dg{
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+    .css-1irllrr {
+        border-bottom: 1px solid red;
+    } */
+         .css-1jry60j {
+        width: 87% !important;
+    }
+    .css-16im6xz-MuiTypography-root {
+    text-align: center !important;
+    }
+    .css-1e2it0u {
+    background-color: white;
+    padding: 14px !important;
+    width: 391px;
+    text-align: center;
+    border-radius: 4px  !important;
+}
+.css-tjtk5y-MuiModal-root .MuiBackdrop-root {
+    backdrop-filter: blur(0px) !important;
+}
+.css-1t5mlgp {
+    left: 50% !important;
+    width: 300px !important;
+    top: 50% !important;
+        padding: 20px !important;
+}
+/* .css-gg4vpm {
+profile
+    display: flex;
+    flex-direction: column !important;
+} */
+}
+.css-w2ut5c {
+    width: 300px !important;
+    padding: 8px 16px !important;
+}
+.css-10tu7tt {
+    border-bottom: 1px solid #d4cfcf;
+}
+.css-1ilz48j img{
+      width: 150.538px !important;
+    height: 57px !important;
+}
+
+.css-10tu7tt{
+  padding-bottom: 8px !important;
+}
+.css-18l0m4o {
+    width: 240px !important;
+    height: 80px !important;
+}
+.css-1ff04o7-MuiDrawer-docked .MuiDrawer-paper{
+  background-color: #d3cfcf !important;
+}
+@media (min-width: 299px) and (max-width:369px)  {
+.css-wuyp7t-MuiPaper-root-MuiCard-root{
+  padding: 12px !important;
+}
+}
+
+.css-jc00ux {
+    width: 398px !important;
+    display: block !important;
+    margin: auto !important;
+}
+.css-16n7w7r {
+  width:85% !important;
+}
+.css-b9qoyh-MuiTypography-root{
+  padding-bottom: 8px;
+}
+
+.css-1q3wytu-MuiTypography-root {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 32px !important;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.96px;
+}
+.css-10tu7tt{
+  height: 72px !important;
+}
+.css-aqk5f1 {
+    border-bottom: 1px solid #e0e0e0;
+}
+.css-ss1w7n-MuiListItemText-root {
+    color: #000000 !important;
+}
+.css-1t334b7-MuiSvgIcon-root {
+    color: #757575 !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 299px) and (max-width:499px)  {
+
+.css-1lgiqgm {
+        width: 90% !important;
+}
+.css-sw88tt-MuiButtonBase-root-MuiButton-root {
+    margin-left: 115px !important;
+}
+.css-gg4vpm {
+    flex-direction: column !important;
+}
+.css-1588wxq {
+    padding: 24px 1px !important;
+}
+.css-139reup-MuiFormControl-root-MuiTextField-root {
+    width: 100% !important;
+}
+.css-7jy9kc-MuiFormControl-root-MuiTextField-root {
+    width: 100% !important;
+}
+.css-139reup-MuiFormControl-root-MuiTextField-root {
+    margin: 15px 0px !important;
+}
+.css-1lgiqgm {
+    height: auto !important;
+ }
+.css-sw88tt-MuiButtonBase-root-MuiButton-root {
+    margin-top: 20px !important;
+  }
+  .css-1jpc804-MuiDivider-root {
+    margin-top: 15px !important;
+  }
+  .css-17bg491-MuiTypography-root {
+    margin-bottom: 10px !important;
+  }
+}
+
+@media (min-width: 299px) and (max-width:673px)  {
+  .css-1chs2at {
+    width: 90% !important;
+  }
+}
+.css-10tu7tt {
+    height: 160px !important;
+}
+.css-6lcxmh{
+  border-bottom: none !important;
+}
+.css-10tu7tt{
+  padding: 0px !important;
+}
+.css-161zyz4 img{
+  height: 57px !important;
+}
+
+.css-161zyz4 {
+    padding-top: 8px !important;
+}
+.css-10tu7tt {
+    padding-bottom: 10px !important;
+        height: 180px !important;
+
+ }
+ .css-1jh1g3-MuiTypography-root {
+    padding: 20px;
+ }
+
+@media (min-width:  1463px){
+  .css-10tu7tt {
+        padding-bottom: 0px !important;
+        height: 80px !important;
+
+ }
+ .css-13420go {
+    padding-bottom: 10px;
+}
+}
+.css-qunlye {
+    overflow: hidden;
+}    
+
+@media (min-width: 600px) {
+    .css-7vgba-MuiPaper-root-MuiCard-root {
+        width: 300px;
+        margin: auto;
+    }
+}
+@media (max-width: 799px) {
+    .css-7vgba-MuiPaper-root-MuiCard-root {
+        width: 300px !important;
+        margin: auto;
+    }
+}
